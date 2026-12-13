@@ -1,0 +1,58 @@
+const students = [
+  {
+    id: 1,
+    name: "Aarav Sharma",
+    rollNumber: "CS2024001",
+    department: "Computer Science",
+    semester: 6,
+    cgpa: 9.2,
+    photo: "https://i.pravatar.cc/300?img=12",
+  },
+  {
+    id: 2,
+    name: "Priya Patel",
+    rollNumber: "IT2024002",
+    department: "Information Technology",
+    semester: 5,
+    cgpa: 8.7,
+    photo: "https://i.pravatar.cc/300?img=47",
+  },
+  {
+    id: 3,
+    name: "Rahul Verma",
+    rollNumber: "EC2024003",
+    department: "Electronics",
+    semester: 4,
+    cgpa: 7.9,
+    photo: "https://i.pravatar.cc/300?img=13",
+  },
+  {
+    id: 4,
+    name: "Ananya Singh",
+    rollNumber: "CS2024004",
+    department: "Computer Science",
+    semester: 6,
+    cgpa: 9.6,
+    photo: "https://i.pravatar.cc/300?img=44",
+  },
+  {
+    id: 5,
+    name: "Vikram Kumar",
+    rollNumber: "ME2024005",
+    department: "Mechanical",
+    semester: 3,
+    cgpa: 8.1,
+    photo: "https://i.pravatar.cc/300?img=60",
+  },
+  {
+    id: 6,
+    name: "Sneha Gupta",
+    rollNumber: "IT2024006",
+    department: "Information Technology",
+    semester: 5,
+    cgpa: 9.0,
+    photo: "https://i.pravatar.cc/300?img=45",
+  },
+];
+
+export default students;

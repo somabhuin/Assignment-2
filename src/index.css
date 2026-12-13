@@ -1,0 +1,312 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.header {
+  height: 76px;
+  padding: 0 8%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e9edf4;
+}
+
+.header-logo,
+.header-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #3447d5;
+  font-weight: 800;
+}
+
+.header-logo {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 22px;
+}
+
+.logo-highlight {
+  color: #172033;
+}
+
+.header-info {
+  color: #68748a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.main-container {
+  width: min(1100px, 88%);
+  margin: 0 auto;
+  padding: 65px 0 80px;
+}
+
+.welcome-section {
+  margin-bottom: 55px;
+}
+
+.welcome-tag {
+  display: inline-block;
+  color: #4355dc;
+  background: #e9ecff;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin-bottom: 18px;
+}
+
+.welcome-section h1 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(32px, 5vw, 46px);
+  line-height: 1.2;
+  letter-spacing: -1.8px;
+  margin-bottom: 14px;
+}
+
+.welcome-section h1 span {
+  color: #4355dc;
+}
+
+.welcome-section p,
+.section-heading p {
+  color: #788398;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.student-section {
+  width: 100%;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.section-heading h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.student-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #e7eaf1;
+  padding: 11px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #5363d9;
+  white-space: nowrap;
+}
+
+.list-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  color: #4d5870;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #e4e8f0;
+  border-radius: 8px;
+  padding: 9px 12px;
+  color: #5966d8;
+}
+
+.sort-control select {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #344057;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.student-card {
+  display: flex;
+  gap: 19px;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e9edf4;
+  border-radius: 13px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(33, 48, 90, 0.08);
+}
+
+.student-photo {
+  width: 90px;
+  height: 105px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #edf0ff;
+}
+
+.student-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.student-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.student-details h3 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.student-department {
+  color: #7a8498;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.student-info {
+  display: grid;
+  gap: 9px;
+}
+
+.student-info p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #667187;
+  font-size: 12px;
+}
+
+.student-info svg {
+  color: #5364d8;
+  flex-shrink: 0;
+}
+
+.cgpa {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid #edf0f5;
+  color: #657087;
+  font-size: 12px;
+}
+
+.cgpa svg {
+  color: #e5a32d;
+}
+
+.cgpa strong {
+  margin-left: auto;
+  color: #3447d5;
+  font-size: 16px;
+}
+
+.footer {
+  min-height: 75px;
+  padding: 20px;
+  background: #ffffff;
+  border-top: 1px solid #e9edf4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #7a8498;
+  font-size: 13px;
+}
+
+.footer svg {
+  color: #4355dc;
+}
+
+@media (max-width: 700px) {
+  .header {
+    padding: 0 6%;
+  }
+
+  .main-container {
+    width: 90%;
+    padding: 45px 0 60px;
+  }
+
+  .student-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .student-card {
+    padding: 15px;
+    gap: 13px;
+  }
+
+  .student-photo {
+    width: 75px;
+    height: 90px;
+  }
+
+  .student-details h3 {
+    font-size: 15px;
+  }
+
+  .sort-control select {
+    max-width: 145px;
+  }
+
+  .header-logo {
+    font-size: 19px;
+  }
+}
